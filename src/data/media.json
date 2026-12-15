@@ -1,0 +1,552 @@
+{
+ "oath-ceremony": {
+  "file": "Hamilton Ontario Citizenship Ceremony (48087247618).jpg",
+  "artist": "Joey Coleman",
+  "license": "CC BY-SA 2.0"
+ },
+ "oath-why-king": {
+  "file": "His Majesty The King of Canada Charles III.png",
+  "artist": "Hayden Soloviev",
+  "license": "CC BY 4.0"
+ },
+ "magna-carta": {
+  "file": "Magna Carta (British Library Cotton MS Augustus II.106).jpg",
+  "artist": "Barons and King John of England",
+  "license": "Public domain"
+ },
+ "four-freedoms": {
+  "file": "March of Hearts crowd on Parliament Hill 2004.jpg",
+  "artist": "Montrealais",
+  "license": "CC BY-SA 3.0"
+ },
+ "habeas-corpus": {
+  "file": "Writ of Habeas Corpus signed by Richmond M. Pearson.jpg",
+  "artist": "Richmond M. Pearson",
+  "license": "Public domain"
+ },
+ "charter-1982": {
+  "file": "Canadian Charter of Rights and Freedoms (English).jpg",
+  "artist": "Canadian Heritage",
+  "license": "OGL-C 2.0"
+ },
+ "charter-rights": {
+  "file": "Canadian passport (US UK stamps).jpg",
+  "artist": "Jon Evans",
+  "license": "CC BY 2.0"
+ },
+ "equality": {
+  "file": "Ottawa Parliament Gardens Famous Five Women are Persons.jpg",
+  "artist": "John.B.Codrington",
+  "license": "CC BY-SA 4.0"
+ },
+ "six-duties": {
+  "file": "Toronto Consulate volunteers at food bank.jpg",
+  "artist": "US Mission Canada",
+  "license": "CC BY 2.0"
+ },
+ "defending-canada": {
+  "file": "Royal Canadian Air Cadets marching.jpg",
+  "artist": "Patrick Tam",
+  "license": "CC BY-SA 3.0"
+ },
+ "peace-order": {
+  "file": "British North America Act, 1867.jpg",
+  "artist": "Parliament of the United Kingdom",
+  "license": "Public domain"
+ },
+ "first-here": {
+  "file": "Totem pole Haida BM.jpg",
+  "artist": "Thomas Athol Joyce",
+  "license": "Public domain"
+ },
+ "residential-schools": {
+  "file": "Children in class at the Catholic residential school of Fort George, QC (1939).jpg",
+  "artist": "Unknown author",
+  "license": "Public domain"
+ },
+ "three-groups": {
+  "file": "Canada Day Iqaluit 19990701.jpg",
+  "artist": "Kaihsu Tai",
+  "license": "CC BY 2.5"
+ },
+ "two-languages": {
+  "file": "Bilingual sign at Edmonton airport security.jpg",
+  "artist": "Sdkb",
+  "license": "CC BY-SA 4.0"
+ },
+ "acadians": {
+  "file": "New Brunswick Canada Acadie Flags.jpg",
+  "artist": "Gabriel Picard",
+  "license": "CC BY-SA 4.0"
+ },
+ "quebecers": {
+  "file": "Fête nationale du Quebec.jpg",
+  "artist": "Montrealais",
+  "license": "CC BY-SA 2.5"
+ },
+ "unity-diversity": {
+  "file": "John Buchan - geograph.org.uk - 4012953.jpg",
+  "artist": "Bill Nicholls",
+  "license": "CC BY-SA 2.0"
+ },
+ "land-of-immigrants": {
+  "file": "2026 Toronto Caribana Parade 49.jpg",
+  "artist": "Danielle G. Campbell",
+  "license": "CC BY-SA 4.0"
+ },
+ "faith-and-freedom": {
+  "file": "Place Royale and Notre-Dame-des-Victoires at night.jpg",
+  "artist": "Wilfredo Rodríguez",
+  "license": "CC0"
+ },
+ "black-loyalists": {
+  "file": "Birchtown, Nova Scotia (cropped).jpg",
+  "artist": "Madereugeneandrew",
+  "license": "CC BY-SA 4.0"
+ },
+ "native-peoples": {
+  "file": "Reconstructed Huron Wendat long house at Huron Wendat Museum in Wendake Quebec.jpg",
+  "artist": "Neufast",
+  "license": "CC BY-SA 3.0"
+ },
+ "vikings-cabot": {
+  "file": "2022-08-27 04 Silhouette sculpture of Norsemen above L'Anse aux Meadows, NFL CAN.jpg",
+  "artist": "Gordon Leggett",
+  "license": "CC BY-SA 4.0"
+ },
+ "kanata": {
+  "file": "Auguste Lemoine - Jacques Cartier - 1895.jpg",
+  "artist": "Auguste Lemoine",
+  "license": "Public domain"
+ },
+ "champlain": {
+  "file": "Champlain Habitation de Quebec.jpg",
+  "artist": "Samuel de Champlain",
+  "license": "Public domain"
+ },
+ "fur-trade": {
+  "file": "Canoe Manned by Voyageurs Passing a Waterfall.jpg",
+  "artist": "Frances Anne Hopkins",
+  "license": "Public domain"
+ },
+ "plains-of-abraham": {
+  "file": "Benjamin West - The Death of General Wolfe - WGA25558.jpg",
+  "artist": "Benjamin West",
+  "license": "Public domain"
+ },
+ "quebec-act": {
+  "file": "Province of Quebec 1774.gif",
+  "artist": "Les Frères Maristes",
+  "license": "Public domain"
+ },
+ "loyalists": {
+  "file": "Monument to the landing of the Loyalists.JPG",
+  "artist": "Skeezix1000",
+  "license": "CC BY-SA 3.0"
+ },
+ "democracy-begins": {
+  "file": "Débat sur les langues lors de la première Assemblée législative du Bas-Canada le 21 janvier 1793.jpg",
+  "artist": "Charles Huot",
+  "license": "Public domain"
+ },
+ "abolition": {
+  "file": "Portrait of Sir John Graves Simcoe.jpg",
+  "artist": "Jean-Laurent Mosnier",
+  "license": "Public domain"
+ },
+ "early-economy": {
+  "file": "Fort Langley along the Fraser River, British Columbia (S2004-893 LS).jpg",
+  "artist": "Agnes Deans Cameron",
+  "license": "CC BY-SA 4.0"
+ },
+ "war-1812-invasion": {
+  "file": "Battle of Queenston Heights, Artist Unknown.jpg",
+  "artist": "James B. Dennis",
+  "license": "Public domain"
+ },
+ "laura-secord": {
+  "file": "Mrs James Secord.jpg",
+  "artist": "Anonymous",
+  "license": "Public domain"
+ },
+ "white-house-burns": {
+  "file": "Burning of Washington 1814.jpg",
+  "artist": "Unknown author",
+  "license": "Public domain"
+ },
+ "rebellions": {
+  "file": "Saint-Eustache-Patriotes.jpg",
+  "artist": "Lord Charles Beauclerk",
+  "license": "Public domain"
+ },
+ "responsible-gov": {
+  "file": "Louis-Hippolyte La Fontaine vers 1863.jpg",
+  "artist": "Unknown",
+  "license": "Public domain"
+ },
+ "fathers": {
+  "file": "Fathers of Confederation by Robert Harris.jpg",
+  "artist": "Robert Harris (painting)",
+  "license": "Public domain"
+ },
+ "dominion": {
+  "file": "Coat of arms of Canada (1921).jpg",
+  "artist": "Alexander Scott",
+  "license": "Public domain"
+ },
+ "expansion": {
+  "file": "Canada provinces evolution.gif",
+  "artist": "Golbez",
+  "license": "CC BY 2.5"
+ },
+ "macdonald": {
+  "file": "John A. Macdonald, 1863.jpg",
+  "artist": "William Notman",
+  "license": "Public domain"
+ },
+ "riel": {
+  "file": "Louis Riel.jpg",
+  "artist": "I. Bennetto & Co.",
+  "license": "Public domain"
+ },
+ "mounties": {
+  "file": "RCMP Musical Ride (2016).jpg",
+  "artist": "Andrea_44",
+  "license": "CC BY 2.0"
+ },
+ "last-spike": {
+  "file": "Craigellachie (BC, Canada), The Last Spike, Denkmal -- 2022 -- 110459.jpg",
+  "artist": "Dietmar Rabich",
+  "license": "CC BY-SA 4.0"
+ },
+ "laurier-west": {
+  "file": "Sir Wilfrid Laurier.jpg",
+  "artist": "Gerald Sinclair Hayward",
+  "license": "Public domain"
+ },
+ "boer-war": {
+  "file": "Royal Canadian Troops at the Battle of Paardeberg.jpg",
+  "artist": "Unknown",
+  "license": "Public domain"
+ },
+ "vimy": {
+  "file": "2017-05 Canadian National Vimy Memorial 04.jpg",
+  "artist": "0x010C",
+  "license": "CC BY-SA 3.0"
+ },
+ "currie-armistice": {
+  "file": "ArthurCurrie.jpg",
+  "artist": "Unknown photographer",
+  "license": "Public domain"
+ },
+ "poppy": {
+  "file": "A vintage Canadian Vetcraft Remembrance Poppy.jpg",
+  "artist": "Heatherannej",
+  "license": "CC BY-SA 4.0"
+ },
+ "suffrage": {
+  "file": "Agnes Macphail - PA-165870 (cropped).jpg",
+  "artist": "Yousuf Karsh",
+  "license": "Public domain"
+ },
+ "between-wars": {
+  "file": "UnemployedMarch.jpg",
+  "artist": "Unknown author",
+  "license": "Public domain"
+ },
+ "wwii": {
+  "file": "HMCS Barrie.jpg",
+  "artist": "Canadian War Museum",
+  "license": "Public domain"
+ },
+ "d-day": {
+  "file": "Canadian troops on their way to Juno Beach.jpg",
+  "artist": "Dennis Sullivan",
+  "license": "Public domain"
+ },
+ "japanese-canadians": {
+  "file": "Japanese Canadian collection - Japanese Canadian Internment Camp (I0057222) (cropped).tif",
+  "artist": "Unknown",
+  "license": "Public domain"
+ },
+ "prosperity": {
+  "file": "Imperial Leduc No. 1 oil well, Leduc, Alberta (34748205822).jpg",
+  "artist": "Provincial Archives of Alberta",
+  "license": "No restrictions"
+ },
+ "world-stage": {
+  "file": "UNEF.Canada.Panama.74.jpeg",
+  "artist": "Unknown",
+  "license": "Public domain"
+ },
+ "quiet-revolution": {
+  "file": "1967 July Expo 67 Montreal (3).jpg",
+  "artist": "ArtLink2Fun",
+  "license": "CC BY-SA 4.0"
+ },
+ "vote-for-all": {
+  "file": "Elections Canada directional sign for polling station 2011.jpg",
+  "artist": "Roland Tanglao",
+  "license": "CC BY 2.0"
+ },
+ "refugees": {
+  "file": "Vietnamese refugees on board USS MAGOFFIN.jpg",
+  "artist": "Naval History and Heritage Command",
+  "license": "Public domain"
+ },
+ "group-of-seven": {
+  "file": "Tom Thomson - The Jack Pine 1916.jpg",
+  "artist": "Tom Thomson",
+  "license": "Public domain"
+ },
+ "writers": {
+  "file": "Tekahionwake ca 1895.jpg",
+  "artist": "Cochran",
+  "license": "Public domain"
+ },
+ "terry-fox": {
+  "file": "2017-10-07 01 Terry Fox Statue at Mile 0, St. John's NL Canada.jpg",
+  "artist": "Gordon Leggett",
+  "license": "CC BY-SA 4.0"
+ },
+ "champions": {
+  "file": "James Naismith with a basketball.jpg",
+  "artist": "Unknown",
+  "license": "Public domain"
+ },
+ "insulin": {
+  "file": "C. H. Best and F. G. Banting ca. 1924.png",
+  "artist": "Unknown author",
+  "license": "Public domain"
+ },
+ "inventors": {
+  "file": "Entrance to Alexander Graham Bell National Historic Site of Canada.JPG",
+  "artist": "Skeezix1000",
+  "license": "CC BY-SA 3.0"
+ },
+ "federal-state": {
+  "file": "Centre Block - Parliament Hill.jpg",
+  "artist": "Saffron Blaze",
+  "license": "CC BY-SA 3.0"
+ },
+ "parliament": {
+  "file": "Senate of Canada temporary chamber, 2019.jpg",
+  "artist": "Kelvin Chan",
+  "license": "CC BY-SA 4.0"
+ },
+ "bill-to-law": {
+  "file": "West Block Temp House of Commons, 2022.jpg",
+  "artist": "Hutima",
+  "license": "CC BY-SA 4.0"
+ },
+ "monarchy": {
+  "file": "Ottawa - Rideau Hall.JPG",
+  "artist": "Concierge.2C",
+  "license": "CC BY-SA 3.0"
+ },
+ "three-branches": {
+  "file": "Ottawa - ON - Oberster Gerichtshof von Kanada.jpg",
+  "artist": "Wladyslaw",
+  "license": "CC BY-SA 3.0"
+ },
+ "ridings": {
+  "file": "Canadian Federal Election 2019 - Results by Riding.png",
+  "artist": "DrRandomFactor",
+  "license": "CC BY-SA 4.0"
+ },
+ "can-i-vote": {
+  "file": "Elections Canada polling station 2015 (22123881438).jpg",
+  "artist": "ishmael n. daro",
+  "license": "CC BY 2.0"
+ },
+ "secret-ballot": {
+  "file": "Canadian nurses voting 1917.jpg",
+  "artist": "William Rider-Rider",
+  "license": "Public domain"
+ },
+ "after-election": {
+  "file": "Diefenbaker addressing the House of Commons Jan 1959 (4301796).jpg",
+  "artist": "Chris Lund",
+  "license": "Public domain"
+ },
+ "other-levels": {
+  "file": "Mississauga City Council Chamber, 2009.jpg",
+  "artist": "Ian Muttoo",
+  "license": "CC BY-SA 2.0"
+ },
+ "innocent": {
+  "file": "Justice statue.jpg",
+  "artist": "Michal Maňas",
+  "license": "CC BY 4.0"
+ },
+ "courts": {
+  "file": "Federal courtroom in Supreme Court of Canada Building.jpg",
+  "artist": "Mr Serjeant Buzfuz",
+  "license": "CC0"
+ },
+ "police": {
+  "file": "Ontario Provincial Police CAR 1.jpg",
+  "artist": "Unknown",
+  "license": "CC BY-SA 3.0"
+ },
+ "crown": {
+  "file": "Crown of Canada 2023.svg",
+  "artist": "Wikimedia Commons contributors",
+  "license": "CC BY-SA 4.0"
+ },
+ "flag": {
+  "file": "Peace Tower and flag - 2003 (DSC00595).jpg",
+  "artist": "Sikander Iqbal",
+  "license": "CC BY-SA 4.0"
+ },
+ "maple-fleur": {
+  "file": "Flag of Quebec in Nicolet.jpg",
+  "artist": "Quintin Soloviev",
+  "license": "CC BY 4.0"
+ },
+ "coat-of-arms": {
+  "file": "Royal Coat of arms of Canada.svg",
+  "artist": "Wikimedia Commons contributors",
+  "license": "CC BY-SA 4.0"
+ },
+ "beaver": {
+  "file": "North American Beaver (Castor canadensis) - Algonquin Provincial Park, Ontario 01.jpg",
+  "artist": "Ryan Hodnett",
+  "license": "CC BY-SA 4.0"
+ },
+ "parliament-buildings": {
+  "file": "Ottawa Peace Tower seen from the east.jpg",
+  "artist": "Ymblanter",
+  "license": "CC BY-SA 4.0"
+ },
+ "hockey": {
+  "file": "Stanley Cup, 2015.jpg",
+  "artist": "Alex Goykhman",
+  "license": "CC BY-SA 4.0"
+ },
+ "official-languages": {
+  "file": "Bilingual stop sign, Pain Court, Ontario, 2026-05-17 01.jpg",
+  "artist": "Chris Woodrich",
+  "license": "CC BY-SA 4.0"
+ },
+ "o-canada": {
+  "file": "Calixa Lavallée.png",
+  "artist": "L'Opinion publique",
+  "license": "Public domain"
+ },
+ "order-of-canada": {
+  "file": "3 Order of Canada grades.JPG",
+  "artist": "Dowew",
+  "license": "FAL"
+ },
+ "victoria-cross": {
+  "file": "Unknown artist - Victoria Cross Medal - SJA-0000-03608-530 - Jersey Museum and Art Gallery.jpg",
+  "artist": "Anonymous",
+  "license": "Public domain"
+ },
+ "calendar": {
+  "file": "Canada Day fireworks Ottawa 2011.jpg",
+  "artist": "Brian Gratwicke",
+  "license": "CC BY 2.0"
+ },
+ "trade": {
+  "file": "Vancouver's container port - A.jpg",
+  "artist": "Ze Moufette",
+  "license": "CC BY 2.0"
+ },
+ "three-industries": {
+  "file": "31 Pumpjack in oil well - oil industry in Alberta, Canada.jpg",
+  "artist": "Marek Ślusarczyk (Tupungato)",
+  "license": "CC BY 3.0"
+ },
+ "us-partner": {
+  "file": "Peace Arch, U.S.-Canada border.jpg",
+  "artist": "Waqcku",
+  "license": "Public domain"
+ },
+ "size": {
+  "file": "Canada (orthographic projection).svg",
+  "artist": "Ssolbergj",
+  "license": "GFDL"
+ },
+ "ottawa": {
+  "file": "Parliament Hill from the Ottawa River.JPG",
+  "artist": "Óðinn",
+  "license": "CC BY-SA 2.5 ca"
+ },
+ "nl": {
+  "file": "Jellybean Row Houses of St. John's, Newfoundland.jpg",
+  "artist": "miketnorton",
+  "license": "CC BY 2.0"
+ },
+ "pei": {
+  "file": "NB - Confederation Bridge1.jpg",
+  "artist": "Wladyslaw",
+  "license": "CC BY-SA 3.0"
+ },
+ "ns": {
+  "file": "Bay of Fundy Low Tide.jpg",
+  "artist": "Samuel Wantman",
+  "license": "CC BY-SA 3.0"
+ },
+ "nb": {
+  "file": "FrederictonNB SaintJohnRiver.jpg",
+  "artist": "Treeman",
+  "license": "Public domain"
+ },
+ "central-overview": {
+  "file": "View of St. Lawrence River 09.jpg",
+  "artist": "Fabian Roudra Baroi",
+  "license": "CC BY-SA 4.0"
+ },
+ "quebec-prov": {
+  "file": "Chateau Frontenac at dusk in Quebec City.jpg",
+  "artist": "Wilfredo Rodríguez",
+  "license": "CC0"
+ },
+ "ontario": {
+  "file": "Sunset Toronto Skyline Panorama Crop from Snake Island.jpg",
+  "artist": "Jchmrt",
+  "license": "CC BY-SA 4.0"
+ },
+ "manitoba": {
+  "file": "WinnipegPortageAndMain.jpg",
+  "artist": "Unknown",
+  "license": "Public domain"
+ },
+ "saskatchewan": {
+  "file": "Grain elevator in Saskatchewan.jpg",
+  "artist": "Janusz Sobolewski",
+  "license": "CC BY 2.0"
+ },
+ "alberta": {
+  "file": "Banff National Park (AB, Canada), Lake Louise -- 2022 -- 2206.jpg",
+  "artist": "Dietmar Rabich",
+  "license": "CC BY-SA 4.0"
+ },
+ "bc": {
+  "file": "British Columbia Parliament Building in Victoria, British Columbia, Canada 07.jpg",
+  "artist": "Michal Klajban",
+  "license": "CC BY-SA 4.0"
+ },
+ "north-overview": {
+  "file": "Nunavut tundra -a.jpg",
+  "artist": "ADialla",
+  "license": "CC BY 2.0"
+ },
+ "yukon": {
+  "file": "Line of Klondikers ascending Chilkoot Pass, Alaska, 1898 (HEGG 37).jpeg",
+  "artist": "Eric A. Hegg",
+  "license": "Public domain"
+ },
+ "nwt": {
+  "file": "Yellowknife, Northwest Territories.jpg",
+  "artist": "Quintin Soloviev",
+  "license": "CC BY 4.0"
+ },
+ "nunavut": {
+  "file": "Iqaluit, Nunavut.jpg",
+  "artist": "Quintin Soloviev",
+  "license": "CC BY 4.0"
+ }
+}

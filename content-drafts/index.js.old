@@ -1,0 +1,32 @@
+import b1 from './books/01-citizenship.js'
+import b2 from './books/02-who-we-are.js'
+import b3 from './books/03-early-canada.js'
+import b4 from './books/04-building-a-nation.js'
+import b5 from './books/05-modern-canada.js'
+import b6 from './books/06-government.js'
+import b7 from './books/07-symbols.js'
+import b8 from './books/08-economy-regions.js'
+import media from './media.json'
+import { questions } from './questions.js'
+
+export const AUDIO_BASE = 'https://www.canada.ca/content/dam/ircc/migration/ircc/english/department/media/multimedia/audio/discover/'
+export const GUIDE_BASE = 'https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada/read-online/'
+export const GUIDE_HOME = 'https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/discover-canada.html'
+export const OATH_VIDEO = 'https://www.youtube-nocookie.com/embed/m-qy8T2MhYw'
+
+export const books = [b1, b2, b3, b4, b5, b6, b7, b8].map((b, i) => ({ ...b, number: i + 1 }))
+
+// Flat ordered list of stories (the "pathway")
+export const stories = []
+for (const b of books) {
+  for (const c of b.chapters) {
+    for (const s of c.stories) {
+      stories.push({ ...s, bookId: b.id, chapterId: c.id, chapterTitle: c.title, bookTitle: b.title, media: media[s.id] || null })
+    }
+  }
+}
+export const storyById = Object.fromEntries(stories.map((s) => [s.id, s]))
+export const bookById = Object.fromEntries(books.map((b) => [b.id, b]))
+export const storiesOfBook = (id) => stories.filter((s) => s.bookId === id)
+export const questionsOfBook = (id) => questions.filter((q) => q.book === id)
+export { questions }
