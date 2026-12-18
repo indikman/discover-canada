@@ -46,6 +46,7 @@ After the first visit, the app shell works offline. Story photos are cached afte
 | --- | --- |
 | Stories and slides, one file per book | `src/data/book1.js` to `src/data/book8.js` |
 | Quiz questions, one file per book | `src/data/book1-questions.js` to `src/data/book8-questions.js` |
+| Timeline years, events and people | `src/data/timeline.js` |
 | Images (Wikimedia Commons file, author, licence) | `src/data/media.json` and `src/data/media.js` |
 | Published books | `src/data/index.js` |
 | Colours and type (Canada.ca-inspired, Lato) | `src/style.css` |

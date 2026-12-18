@@ -7,6 +7,7 @@ const route = useRoute()
 const fullscreen = computed(() => route.meta.fullscreen)
 const tabs = [
   { to: '/', name: 'learn', label: 'Learn' },
+  { to: '/timeline', name: 'timeline', label: 'Timeline' },
   { to: '/quiz', name: 'quiz', label: 'Quiz' },
   { to: '/play', name: 'play', label: 'Practice' },
   { to: '/me', name: 'me', label: 'Me' }
@@ -119,7 +120,7 @@ main {
   }
   .tabbar {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(5, 1fr);
     position: fixed;
     left: 0;
     right: 0;
