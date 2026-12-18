@@ -32,6 +32,9 @@ function choose(o) {
   recordAnswer(quiz.value.id, o === quiz.value.answer)
   emit('answered', o === quiz.value.answer)
 }
+
+// Size the big text from its longest word, so it always fits the screen width
+const bigChars = (t) => Math.max(4, ...String(t).split(/\s+/).map((w) => w.length))
 </script>
 
 <template>
@@ -71,7 +74,7 @@ function choose(o) {
     <!-- BIG NUMBER / WORD -->
     <template v-else-if="s.type === 'big'">
       <div class="center">
-        <p class="bignum">{{ s.big }}</p>
+        <p class="bignum" :style="{ '--chars': bigChars(s.big) }">{{ s.big }}</p>
         <p class="sentence">{{ s.text }}</p>
       </div>
     </template>
@@ -91,7 +94,7 @@ function choose(o) {
         <h3 class="list-title">{{ s.title }}</h3>
         <ol class="tiles">
           <li v-for="(it, i) in s.items" :key="i">
-            <span class="tile-k">{{ it.k }}</span>
+            <span v-if="it.k" class="tile-k">{{ it.k }}</span>
             <span class="tile-t">{{ it.t }}</span>
           </li>
         </ol>
@@ -172,6 +175,7 @@ function choose(o) {
   overflow: hidden;
 }
 .center {
+  container-type: inline-size;
   flex: 1;
   display: flex;
   flex-direction: column;
@@ -293,7 +297,9 @@ function choose(o) {
 
 /* big */
 .bignum {
-  font-size: clamp(3.2rem, 18vw, 5.5rem);
+  /* ~0.6em per character in Lato Black: fill the width, between 1.6rem and 5.5rem */
+  font-size: clamp(1.6rem, calc(150cqi / var(--chars, 4)), 5.5rem);
+  overflow-wrap: anywhere;
   font-weight: 900;
   color: var(--red);
   line-height: 1;
@@ -336,8 +342,9 @@ blockquote {
 }
 .tiles li {
   display: flex;
-  align-items: center;
-  gap: 0.9rem;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.15rem;
   border: 1px solid var(--border);
   border-left: 5px solid var(--red);
   border-radius: var(--radius);
@@ -347,16 +354,15 @@ blockquote {
   line-height: 1.3;
 }
 .tile-k {
-  flex: none;
-  width: 38px;
-  height: 38px;
-  border-radius: 50%;
-  background: var(--navy);
-  color: #fff;
+  color: var(--navy);
+  font-size: 1.25rem;
   font-weight: 900;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+.tone-navy .tile-k,
+.tone-red .tile-k {
+  color: inherit;
 }
 
 /* remember */

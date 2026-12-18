@@ -168,7 +168,7 @@ const toggleAuto = () => (state.settings.autoplay = !state.settings.autoplay)
 
     <div
       class="frame"
-      :class="{ held: holding }"
+      :class="{ held: holding, 'is-paused': paused || holding }"
       @pointerdown="onDown"
       @pointerup="onUp"
       @pointercancel="onCancel"
@@ -217,7 +217,7 @@ const toggleAuto = () => (state.settings.autoplay = !state.settings.autoplay)
       </button>
 
       <p class="sr" aria-live="polite">Slide {{ i + 1 }} of {{ slides.length }}</p>
-      <div v-if="paused || holding" class="paused-badge" aria-hidden="true">Paused</div>
+      <div v-if="paused || holding" class="paused-bar" aria-hidden="true">Paused</div>
     </div>
 
     <button class="side-arrow right" aria-label="Next slide" @click="next"><Icon name="right" :size="28" /></button>
@@ -380,18 +380,22 @@ const toggleAuto = () => (state.settings.autoplay = !state.settings.autoplay)
   padding: 0.6rem 1.3rem;
   cursor: pointer;
 }
-.paused-badge {
+.paused-bar {
   position: absolute;
-  top: 50%;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  background: rgba(17, 24, 32, 0.8);
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 7;
+  background: var(--red);
   color: #fff;
-  padding: 0.4rem 1rem;
-  border-radius: 20px;
+  text-align: center;
   font-weight: 700;
-  z-index: 6;
+  letter-spacing: 0.04em;
+  padding: 0.7rem 1rem calc(0.7rem + env(safe-area-inset-bottom));
   pointer-events: none;
+}
+.is-paused .continue-btn {
+  bottom: calc(3.8rem + env(safe-area-inset-bottom));
 }
 .endcard {
   position: absolute;
